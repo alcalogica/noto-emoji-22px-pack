@@ -1,0 +1,17 @@
+Google Animated Noto Emoji — resized assets (22px)
+
+Attribution: Google / Noto Emoji Project
+Original source: https://googlefonts.github.io/noto-emoji-animation/
+
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Modifications: Images have been resized to 22 pixels in height for
+use in the BG-Mamma emoji catalog and browser extension.
+
+This notice applies to the Google Animated Noto Emoji image assets
+and their resized versions only. It does not license the independent
+source code of the browser extension.
+
+No endorsement by Google is implied.
